@@ -1,0 +1,2 @@
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show')}})},{threshold:.2});document.querySelectorAll('section').forEach(s=>observer.observe(s));
+let last=performance.now();function loop(now){const delta=now-last;last=now;requestAnimationFrame(loop)}requestAnimationFrame(loop);
